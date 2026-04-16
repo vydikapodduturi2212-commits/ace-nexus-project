@@ -1,0 +1,472 @@
+{
+  "users": [
+    {
+      "id": "user-admin",
+      "name": "Aarav Sharma",
+      "email": "admin@acenexus.edu",
+      "role": "admin",
+      "passwordSalt": "4fa96af1918768485c994f01c36ad5f7",
+      "passwordHash": "924114f0ceedfe90546ee2b74573a5717d676060b345cb336c21fa837d031b2f49f3d3ca5f2b9e50235494240e403acead01cf4517e02dbed56bcd1fb383586d"
+    },
+    {
+      "id": "user-faculty",
+      "name": "Dr. Meera Iyer",
+      "email": "faculty@acenexus.edu",
+      "role": "faculty",
+      "passwordSalt": "6db60b9e010e38677dc7acd9bec9d6d5",
+      "passwordHash": "36b2149212cedca8466d37c7cd149e5a607a29f60aa62d1e36de11458a842a49c48545fc881d5fa47cded82d48337844ae8afb37fcc5c42d1de115d7915c07a4"
+    },
+    {
+      "id": "user-student",
+      "name": "Riya Patel",
+      "email": "student@acenexus.edu",
+      "role": "student",
+      "studentId": "student-001",
+      "passwordSalt": "0d0b5590de152e3fa88dbf49b50101e0",
+      "passwordHash": "b816e9791c54b68f86ed005faace56ce2c264c48f93e25a0f0901254199999582297a8974b5e7920cde5bfca4a18d1b9a84eacc0570301e59ad63da2eac58ae4"
+    },
+    {
+      "id": "user-faculty-sravani",
+      "name": "sravani",
+      "email": "sravani@gmail.com",
+      "role": "faculty",
+      "department": "CSE(AI&ML)",
+      "passwordSalt": "b969c7fe5aa55f11440e49089426a7aa",
+      "passwordHash": "030e76ebcc1c55df79c2a296c3234ffa6526538dc47e525089944138dfaf9388466f711e7bf626cd1abf8a9600923e64fd3609dd50a31aa3a43525d86d2aac61"
+    },
+    {
+      "id": "user-faculty-sabitha",
+      "name": "sabitha",
+      "email": "sabitha@gmail.com",
+      "role": "faculty",
+      "department": "CSE(AI & ML)",
+      "passwordSalt": "9b631283fe1636226d6def69b9943c2a",
+      "passwordHash": "7410a219b88ced90e7d653d86399e0b1da9d8b859bd0c537a18d694385ba62a42e68c0418f90c1b980e100b9f572d2bdef6259a2a86256e97b20def887c5763d"
+    },
+    {
+      "id": "user-faculty-jamuna",
+      "name": "Jamuna",
+      "email": "jamuna@gmail.com",
+      "role": "faculty",
+      "department": "CSE(AI&ML)",
+      "passwordSalt": "ea854980c602c0cc137f3ab41e0d3a54",
+      "passwordHash": "39ebcb97ebc6df9d4a21b111b478fe8b08ac02ee13f4875d1bfdac0bcb1993bdf2db533371882d53c97bb128cbb3274e0bf38e7027dec1e8bc5d7e1cf223c742"
+    },
+    {
+      "id": "user-faculty-latha",
+      "name": "latha",
+      "email": "latha@gmail.com",
+      "role": "faculty",
+      "department": "CSE(AI&ML)",
+      "passwordSalt": "fa65171780dc065097cce5236a2656bd",
+      "passwordHash": "3fc101e69f467fd17f1144b6fe4e9086fc87f343f5e55633dde0898fce419ab13efee3ddcd7d1146187cb258e59f21d7d740b23c46fef31162312db441f7c175"
+    },
+    {
+      "id": "user-faculty-bhargavi",
+      "name": "bhargavi",
+      "email": "bhargavi@gmail.com",
+      "role": "faculty",
+      "department": "CSE(AI&ML)",
+      "passwordSalt": "2c399d49ac83393437405a699ef75dcb",
+      "passwordHash": "f2cee382bd9058870c6e89ea2811a31294725089b375c0fc19dba9735c022515799b38f1dd79ae03b2e740597d6768e1ee3178fc54ac3e07c7c5bb121aae98af"
+    },
+    {
+      "id": "user-student-kavya",
+      "name": "kavya",
+      "email": "kavya@gmail.com",
+      "role": "student",
+      "studentId": "24AG1A05X5",
+      "passwordSalt": "30c224443f008c11e9cb0d756ba3d3fa",
+      "passwordHash": "66a29f5f502f70263367d158c762ad7ab6f668f09128dc9dae905a976cbd41751acd3f3d1a112071989056cdcb6503673b30f0a97058e389ce35c10b48ca2f84"
+    },
+    {
+      "id": "user-student-induhasini",
+      "name": "induhasini",
+      "email": "induhasini@gmail.com",
+      "role": "student",
+      "studentId": "24AG1A6796",
+      "passwordSalt": "c7ec1bf3550cb6bb25c6056048d06ca2",
+      "passwordHash": "a6c65604925cd766aa0332c233874073474245153b46963a41e3db2f49b4e9802bb251d9d2991b22b49e01921cd296e89dfefc6f18e1ea670516baa4b59f415e"
+    },
+    {
+      "id": "user-student-shylaja",
+      "name": "shylaja",
+      "email": "shylaja@gmail.com",
+      "role": "student",
+      "studentId": "24AG1A1230",
+      "passwordSalt": "17ac388b824cc279bba2caa9ee65b160",
+      "passwordHash": "813872ff8f90bf42026bca762819d450a06d6440cb1f1b44da2833afc18801dfc9ff502209e39fc4ef72e2e7fb16cd27c6083fe26d985918b2d21d716b04ffb6"
+    },
+    {
+      "id": "user-student-sathwika",
+      "name": "sathwika",
+      "email": "sathwika@gmail.com",
+      "role": "student",
+      "studentId": "24AG1A6780",
+      "passwordSalt": "6e38af6539f7a8eb9e00903582390c1b",
+      "passwordHash": "eb414564b033b80020d47a11ea57753419e1ef3a7f9759e5e11edd227ce32101217e8180855faeb0182e11e8762bcf4a4b03b4ccb1b97b08e84077d6986d75da"
+    },
+    {
+      "id": "user-student-hasini",
+      "name": "hasini",
+      "email": "hasini@gmail.com",
+      "role": "student",
+      "studentId": "24AG1A6689",
+      "passwordSalt": "701e4dc8bcb6d54a835c248444061177",
+      "passwordHash": "03d81ada4588e222e9a59c27ae3628b322161a87d578607d23d446ed54022a5aa5c2a1f8dffc35492a679490d05c54ab3a51212e305386a535e94f58987b7ccf"
+    }
+  ],
+  "students": [
+    {
+      "id": "student-001",
+      "name": "Riya Patel",
+      "rollNumber": "ACE2026CSE01",
+      "branch": "Computer Science",
+      "semester": 6,
+      "previousCgpa": 8.1
+    },
+    {
+      "id": "student-002",
+      "name": "Karan Singh",
+      "rollNumber": "ACE2026ECE02",
+      "branch": "Electronics",
+      "semester": 6,
+      "previousCgpa": 7.5
+    },
+    {
+      "id": "student-003",
+      "name": "Ananya Das",
+      "rollNumber": "ACE2026IT03",
+      "branch": "Information Technology",
+      "semester": 4,
+      "previousCgpa": 8.7
+    },
+    {
+      "id": "24AG1A05X5",
+      "name": "kavya",
+      "rollNumber": "24AG1A05X5",
+      "branch": "CSE(AI&ML)",
+      "semester": 4,
+      "previousCgpa": 0
+    },
+    {
+      "id": "24AG1A6796",
+      "name": "induhasini",
+      "rollNumber": "24AG1A6796",
+      "branch": "CSE(AI&ML)",
+      "semester": 4,
+      "previousCgpa": 0
+    },
+    {
+      "id": "24AG1A1230",
+      "name": "shylaja",
+      "rollNumber": "24AG1A1230",
+      "branch": "CSE(AI&ML)",
+      "semester": 4,
+      "previousCgpa": 0
+    },
+    {
+      "id": "24AG1A6780",
+      "name": "sathwika",
+      "rollNumber": "24AG1A6780",
+      "branch": "CSE(AI&ML)",
+      "semester": 4,
+      "previousCgpa": 0
+    },
+    {
+      "id": "24AG1A6689",
+      "name": "hasini",
+      "rollNumber": "24AG1A6689",
+      "branch": "CSE(AI&ML)",
+      "semester": 4,
+      "previousCgpa": 0
+    }
+  ],
+  "subjects": [
+    {
+      "id": "subject-001",
+      "name": "Database Management Systems",
+      "code": "CS601",
+      "credits": 4
+    },
+    {
+      "id": "subject-002",
+      "name": "Cloud Computing",
+      "code": "CS602",
+      "credits": 3
+    },
+    {
+      "id": "subject-003",
+      "name": "Operating Systems",
+      "code": "CS603",
+      "credits": 4
+    },
+    {
+      "id": "subject-004",
+      "name": "Applied Mathematics",
+      "code": "MA401",
+      "credits": 3
+    },
+    {
+      "id": "subject-dbms-001",
+      "name": "Database Management Systems",
+      "code": "DBMS",
+      "credits": 4
+    },
+    {
+      "id": "subject-dm-001",
+      "name": "Discrete Mathematics",
+      "code": "DM",
+      "credits": 3
+    },
+    {
+      "id": "subject-iai-001",
+      "name": "Introduction to Artificial Intelligence",
+      "code": "IAI",
+      "credits": 4
+    },
+    {
+      "id": "subject-os-001",
+      "name": "Operating Systems",
+      "code": "OS",
+      "credits": 4
+    }
+  ],
+  "results": [
+    {
+      "id": "result-001",
+      "studentId": "student-001",
+      "subjectMarks": [
+        {
+          "subjectId": "subject-001",
+          "mark": 92,
+          "faculty": "Dr. Meera Iyer"
+        },
+        {
+          "subjectId": "subject-002",
+          "mark": 84,
+          "faculty": "Dr. Meera Iyer"
+        },
+        {
+          "subjectId": "subject-003",
+          "mark": 88,
+          "faculty": "Dr. Meera Iyer"
+        },
+        {
+          "subjectId": "subject-004",
+          "mark": 79,
+          "faculty": "Dr. Meera Iyer"
+        }
+      ],
+      "publishedAt": "2026-04-07T08:00:00.000Z",
+      "updatedAt": "2026-04-07T08:00:00.000Z"
+    },
+    {
+      "id": "result-002",
+      "studentId": "student-002",
+      "subjectMarks": [
+        {
+          "subjectId": "subject-001",
+          "mark": 72,
+          "faculty": "Dr. Meera Iyer"
+        },
+        {
+          "subjectId": "subject-002",
+          "mark": 68,
+          "faculty": "Dr. Meera Iyer"
+        },
+        {
+          "subjectId": "subject-003",
+          "mark": 74,
+          "faculty": "Dr. Meera Iyer"
+        },
+        {
+          "subjectId": "subject-004",
+          "mark": 81,
+          "faculty": "Dr. Meera Iyer"
+        }
+      ],
+      "publishedAt": "2026-04-07T08:30:00.000Z",
+      "updatedAt": "2026-04-07T08:30:00.000Z"
+    },
+    {
+      "id": "result-kavya-001",
+      "studentId": "24AG1A05X5",
+      "subjectMarks": [
+        {
+          "subjectId": "subject-dbms-001",
+          "mark": 86,
+          "faculty": "sravani"
+        },
+        {
+          "subjectId": "subject-dm-001",
+          "mark": 90,
+          "faculty": "sravani"
+        },
+        {
+          "subjectId": "subject-iai-001",
+          "mark": 76,
+          "faculty": "sravani"
+        },
+        {
+          "subjectId": "subject-os-001",
+          "mark": 92,
+          "faculty": "sravani"
+        }
+      ],
+      "publishedAt": "2026-04-08T09:00:00.000Z",
+      "updatedAt": "2026-04-08T09:00:00.000Z"
+    },
+    {
+      "id": "result-induhasini-001",
+      "studentId": "24AG1A6796",
+      "subjectMarks": [
+        {
+          "subjectId": "subject-dbms-001",
+          "mark": 75,
+          "faculty": "sravani"
+        },
+        {
+          "subjectId": "subject-dm-001",
+          "mark": 84,
+          "faculty": "sravani"
+        },
+        {
+          "subjectId": "subject-iai-001",
+          "mark": 98,
+          "faculty": "sravani"
+        },
+        {
+          "subjectId": "subject-os-001",
+          "mark": 84,
+          "faculty": "sravani"
+        }
+      ],
+      "publishedAt": "2026-04-08T09:00:00.000Z",
+      "updatedAt": "2026-04-08T09:00:00.000Z"
+    },
+    {
+      "id": "result-shylaja-001",
+      "studentId": "24AG1A1230",
+      "subjectMarks": [
+        {
+          "subjectId": "subject-dbms-001",
+          "mark": 82,
+          "faculty": "sravani"
+        },
+        {
+          "subjectId": "subject-dm-001",
+          "mark": 87,
+          "faculty": "sravani"
+        },
+        {
+          "subjectId": "subject-iai-001",
+          "mark": 61,
+          "faculty": "sravani"
+        },
+        {
+          "subjectId": "subject-os-001",
+          "mark": 89,
+          "faculty": "sravani"
+        }
+      ],
+      "publishedAt": "2026-04-08T09:00:00.000Z",
+      "updatedAt": "2026-04-08T09:00:00.000Z"
+    },
+    {
+      "id": "result-sathwika-001",
+      "studentId": "24AG1A6780",
+      "subjectMarks": [
+        {
+          "subjectId": "subject-dbms-001",
+          "mark": 78,
+          "faculty": "sravani"
+        },
+        {
+          "subjectId": "subject-dm-001",
+          "mark": 83,
+          "faculty": "sravani"
+        },
+        {
+          "subjectId": "subject-iai-001",
+          "mark": 60,
+          "faculty": "sravani"
+        },
+        {
+          "subjectId": "subject-os-001",
+          "mark": 75,
+          "faculty": "sravani"
+        }
+      ],
+      "publishedAt": "2026-04-08T09:00:00.000Z",
+      "updatedAt": "2026-04-08T09:00:00.000Z"
+    },
+    {
+      "id": "result-hasini-001",
+      "studentId": "24AG1A6689",
+      "subjectMarks": [
+        {
+          "subjectId": "subject-dbms-001",
+          "mark": 84,
+          "faculty": "sravani"
+        },
+        {
+          "subjectId": "subject-dm-001",
+          "mark": 78,
+          "faculty": "sravani"
+        },
+        {
+          "subjectId": "subject-iai-001",
+          "mark": 68,
+          "faculty": "sravani"
+        },
+        {
+          "subjectId": "subject-os-001",
+          "mark": 78,
+          "faculty": "sravani"
+        }
+      ],
+      "publishedAt": "2026-04-08T09:00:00.000Z",
+      "updatedAt": "2026-04-08T09:00:00.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-custom-001",
+      "message": "CSE(AI&ML) semester 4 faculty, students, subjects, and marks were added.",
+      "timestamp": "2026-04-08T09:05:00.000Z"
+    },
+    {
+      "id": "notif-001",
+      "message": "Semester 6 results are now live for Computer Science and Electronics.",
+      "timestamp": "2026-04-07T08:45:00.000Z"
+    },
+    {
+      "id": "notif-002",
+      "message": "Faculty dashboard is ready for new mark uploads.",
+      "timestamp": "2026-04-07T07:20:00.000Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "651b9262a78731e3d925484178302212ba9f1255122535eb",
+      "userId": "user-admin",
+      "createdAt": "2026-04-07T18:38:42.433Z"
+    },
+    {
+      "token": "2cc02b7f3a9e76af2033ac4923cecbb19bbabf7dee5805d9",
+      "userId": "user-student",
+      "createdAt": "2026-04-08T13:19:16.269Z"
+    },
+    {
+      "token": "4e763c8fb050b3e23924de4686f3fd7f9f60c399155af4bd",
+      "userId": "user-faculty",
+      "createdAt": "2026-04-08T13:20:55.644Z"
+    },
+    {
+      "token": "2516b23a1f51990b665f6cec61eb111e221eadfb46cd90d9",
+      "userId": "user-student-hasini",
+      "createdAt": "2026-04-08T16:41:11.439Z"
+    }
+  ]
+}
